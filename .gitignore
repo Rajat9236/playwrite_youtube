@@ -1,0 +1,6 @@
+node_modules/
+youtube-profile/
+traces/
+.env
+*.log
+youtube-*-failure*.png
